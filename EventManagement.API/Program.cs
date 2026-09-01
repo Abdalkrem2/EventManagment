@@ -6,10 +6,9 @@ using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.IdentityModel.Tokens;
 using System.Text;
-using AutoMapper;
+
 
 var builder = WebApplication.CreateBuilder(args);
-
 
 
 builder.Services.AddControllers();
@@ -55,7 +54,7 @@ builder.Services.AddAuthentication(options =>
 
 
 builder.Services.AddScoped<JwtHelper>();
-builder.Services.AddAutoMapper(typeof(Program).Assembly);
+
 
 //
 var app = builder.Build();
